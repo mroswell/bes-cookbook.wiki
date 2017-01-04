@@ -1,9 +1,9 @@
 Welcome to the bes-cookbook wiki!
 
-[[Healthy Desserts]]
+## Healthy Desserts
+[[Cinnamon Apples and Flax ]]
+## Instant Pot
 
-[[Instant Pot]]
-
-[[Entrees]]
+## Entrees
 
 
